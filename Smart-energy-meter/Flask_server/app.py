@@ -12,7 +12,7 @@ CORS(app)
 DB_CONFIG = {
     'host': 'localhost',
     'user': 'root',
-    'password': 'Govind#15',
+    'password': '*****',
     'database': 'energy_meter',
     'auth_plugin': 'mysql_native_password'
 }
